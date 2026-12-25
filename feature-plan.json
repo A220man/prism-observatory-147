@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "current_feature": "model-listing",
+  "features": [
+    {
+      "id": "health-check",
+      "title": "Health Check Endpoint",
+      "status": "done",
+      "acceptance": [
+        "GET /health returns 200 with JSON status",
+        "GET /api/status returns 200 with system info"
+      ],
+      "implementation": ["prism_observatory/health.py"],
+      "tests": ["tests/test_health.py"]
+    },
+    {
+      "id": "model-listing",
+      "title": "Model Listing Endpoint",
+      "status": "planned",
+      "acceptance": [
+        "GET /api/models returns list of available models",
+        "Supports pagination and filtering"
+      ],
+      "implementation": ["prism_observatory/models.py"],
+      "tests": ["tests/test_models.py"]
+    }
+  ]
+}
